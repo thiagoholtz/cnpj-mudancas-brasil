@@ -9,10 +9,19 @@ Mantido pela [Reveno](https://reveno.com.br) a partir do motor de mudanças do [
 | Arquivo | O que tem |
 |---|---|
 | `dados/mudancas-2026-11.csv` | Comparação entre as bases de 10/2026 e 11/2026, por estado e tipo de mudança |
+| `dados/indice-de-aberturas-2026-10.csv` e `.json` | [Índice LeadIA de Aberturas](https://leadia.reveno.com.br/indice-de-aberturas): empresas por mês de abertura (12 meses até 10/2026), por estado, 100 cidades e atividade, sem MEI |
 
 Colunas: `referencia` (mês da base), `uf`, `tipo` (`inaptas`, `baixadas`, `saiu-do-simples`, `mudou-de-porte`, `socio-novo`) e `empresas` (contagem).
 
 O boletim de cada mês, com tabelas e método, fica em https://leadia.reveno.com.br/research/boletim-receita e o CSV mais recente em https://leadia.reveno.com.br/dados/mudancas-AAAA-MM.csv
+
+O arquivo do índice mais recente fica sempre em https://leadia.reveno.com.br/dados/indice-de-aberturas.csv e `.json`. O mês mais novo pode crescer na edição seguinte, quando a Receita completa os registros, e empresas que abriram e já saíram do cadastro ativo podem não aparecer nos meses antigos: não use para calcular variação de um mês para o outro.
+
+Quantas empresas há por segmento, estado e cidade, com resposta pronta para citar: https://leadia.reveno.com.br/respostas
+
+## Usar na sua IA
+
+Servidor MCP sem conta, só leitura: `https://leadia.reveno.com.br/mcp/publico` ([como conectar](https://leadia.reveno.com.br/mcp-cnpj), [código da ponte](https://github.com/thiagoholtz/leadia-mcp-cnpj)).
 
 ## Consultar uma empresa
 
@@ -27,7 +36,7 @@ Veja `exemplos/` (Python e JavaScript) e a documentação em https://leadia.reve
 ## Método e limites
 
 - Fonte: cadastro público de CNPJ da Receita Federal (dados abertos), comparado mês a mês.
-- Contagens incluem todas as naturezas jurídicas, MEI inclusive. Saída do Simples e mudança de porte contam só empresas que seguem ativas. Sócio novo conta empresas ativas com entrada de sócio nos 30 dias até a data mais recente publicada.
+- Nas mudanças, as contagens incluem todas as naturezas jurídicas, MEI inclusive. No Índice de Aberturas, MEI fica de fora. Saída do Simples e mudança de porte contam só empresas que seguem ativas. Sócio novo conta empresas ativas com entrada de sócio nos 30 dias até a data mais recente publicada.
 - A referência é mensal: a data exata de cada mudança não é informada.
 - Situação cadastral não é regularidade fiscal.
 - Sem dados de pessoas físicas.

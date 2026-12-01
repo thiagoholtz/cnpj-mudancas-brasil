@@ -1,0 +1,165 @@
+﻿mes;nivel;codigo;nome;aberturas_sem_mei
+2025-11;brasil;BR;Brasil;96278
+2025-12;brasil;BR;Brasil;93369
+2026-01;brasil;BR;Brasil;120791
+2026-02;brasil;BR;Brasil;125532
+2026-03;brasil;BR;Brasil;148267
+2026-04;brasil;BR;Brasil;123978
+2026-05;brasil;BR;Brasil;116379
+2026-06;brasil;BR;Brasil;119637
+2026-07;brasil;BR;Brasil;131083
+2026-08;brasil;BR;Brasil;144134
+2026-09;brasil;BR;Brasil;122768
+2026-10;brasil;BR;Brasil;113134
+2026-10;estado;SP;São Paulo;38043
+2026-10;estado;MG;Minas Gerais;10696
+2026-10;estado;PR;Paraná;10224
+2026-10;estado;RS;Rio Grande do Sul;6498
+2026-10;estado;SC;Santa Catarina;6444
+2026-10;estado;RJ;Rio de Janeiro;6306
+2026-10;estado;GO;Goiás;4255
+2026-10;estado;BA;Bahia;3715
+2026-10;estado;CE;Ceará;3711
+2026-10;estado;DF;Distrito Federal;3231
+2026-10;estado;PE;Pernambuco;2709
+2026-10;estado;MT;Mato Grosso;2431
+2026-10;estado;ES;Espírito Santo;2229
+2026-10;estado;PA;Pará;1909
+2026-10;estado;MS;Mato Grosso do Sul;1565
+2026-10;estado;MA;Maranhão;1527
+2026-10;estado;PB;Paraíba;1317
+2026-10;estado;AM;Amazonas;1130
+2026-10;estado;RN;Rio Grande do Norte;1044
+2026-10;estado;AL;Alagoas;846
+2026-10;estado;PI;Piauí;781
+2026-10;estado;RO;Rondônia;674
+2026-10;estado;SE;Sergipe;616
+2026-10;estado;TO;Tocantins;600
+2026-10;estado;AP;Amapá;269
+2026-10;estado;RR;Roraima;191
+2026-10;estado;AC;Acre;173
+2026-10;cidade;SP;São Paulo;16839
+2026-10;cidade;PR;Curitiba;3531
+2026-10;cidade;RJ;Rio de Janeiro;3313
+2026-10;cidade;DF;Brasília;3231
+2026-10;cidade;MG;Belo Horizonte;2770
+2026-10;cidade;GO;Goiânia;1721
+2026-10;cidade;CE;Fortaleza;1683
+2026-10;cidade;RS;Porto Alegre;1673
+2026-10;cidade;SP;Campinas;1028
+2026-10;cidade;PE;Recife;940
+2026-10;cidade;SC;Florianópolis;928
+2026-10;cidade;BA;Salvador;907
+2026-10;cidade;AM;Manaus;816
+2026-10;cidade;SP;Guarulhos;753
+2026-10;cidade;MG;Uberlândia;694
+2026-10;cidade;SP;Barueri;688
+2026-10;cidade;PR;Londrina;679
+2026-10;cidade;PB;João Pessoa;664
+2026-10;cidade;SP;Ribeirão Preto;655
+2026-10;cidade;PR;Maringá;655
+2026-10;cidade;SC;Joinville;621
+2026-10;cidade;MS;Campo Grande;620
+2026-10;cidade;MT;Cuiabá;606
+2026-10;cidade;SP;Jundiaí;595
+2026-10;cidade;SP;São Bernardo do Campo;554
+2026-10;cidade;SP;São José dos Campos;545
+2026-10;cidade;SC;Itajaí;532
+2026-10;cidade;SP;Sorocaba;524
+2026-10;cidade;RJ;Niterói;521
+2026-10;cidade;SP;Santo André;518
+2026-10;cidade;SP;São José do Rio Preto;464
+2026-10;cidade;ES;Vitória;457
+2026-10;cidade;SP;Osasco;453
+2026-10;cidade;AL;Maceió;453
+2026-10;cidade;MA;São Luís;452
+2026-10;cidade;RN;Natal;425
+2026-10;cidade;ES;Vila Velha;387
+2026-10;cidade;SC;Blumenau;386
+2026-10;cidade;PR;Cascavel;378
+2026-10;cidade;PA;Belém;374
+2026-10;cidade;RS;Caxias do Sul;360
+2026-10;cidade;MG;Contagem;358
+2026-10;cidade;SE;Aracaju;352
+2026-10;cidade;PI;Teresina;350
+2026-10;cidade;SP;Santos;335
+2026-10;cidade;PR;Ponta Grossa;309
+2026-10;cidade;SP;Franca;305
+2026-10;cidade;ES;Serra;302
+2026-10;cidade;SC;Chapecó;289
+2026-10;cidade;MG;Juiz de Fora;288
+2026-10;cidade;SP;Piracicaba;283
+2026-10;cidade;SP;Mogi das Cruzes;269
+2026-10;cidade;SC;Balneário Camboriú;268
+2026-10;cidade;GO;Aparecida de Goiânia;251
+2026-10;cidade;PR;São José dos Pinhais;248
+2026-10;cidade;MG;Montes Claros;240
+2026-10;cidade;GO;Anápolis;240
+2026-10;cidade;SP;Bauru;237
+2026-10;cidade;SC;São José;236
+2026-10;cidade;TO;Palmas;235
+2026-10;cidade;BA;Feira de Santana;231
+2026-10;cidade;PR;Foz do Iguaçu;231
+2026-10;cidade;RS;Canoas;225
+2026-10;cidade;RJ;Duque de Caxias;224
+2026-10;cidade;SP;Praia Grande;223
+2026-10;cidade;SP;Indaiatuba;221
+2026-10;cidade;MG;Uberaba;221
+2026-10;cidade;RS;Passo Fundo;221
+2026-10;cidade;PR;Arapongas;213
+2026-10;cidade;RO;Porto Velho;209
+2026-10;cidade;PR;Fazenda Rio Grande;205
+2026-10;cidade;SP;São Caetano do Sul;201
+2026-10;cidade;SC;Palhoça;201
+2026-10;cidade;AP;Macapá;200
+2026-10;cidade;CE;Barreira;199
+2026-10;cidade;SP;Cotia;196
+2026-10;cidade;MG;Betim;193
+2026-10;cidade;MT;Rondonópolis;192
+2026-10;cidade;CE;Caucaia;190
+2026-10;cidade;PE;Petrolina;189
+2026-10;cidade;PB;Campina Grande;188
+2026-10;cidade;SC;Criciúma;186
+2026-10;cidade;RJ;Nova Iguaçu;181
+2026-10;cidade;RJ;São Gonçalo;181
+2026-10;cidade;SP;Limeira;179
+2026-10;cidade;SP;Americana;177
+2026-10;cidade;SP;Presidente Prudente;177
+2026-10;cidade;MG;Divinópolis;175
+2026-10;cidade;RR;Boa Vista;174
+2026-10;cidade;SP;São Carlos;174
+2026-10;cidade;PE;Caruaru;173
+2026-10;cidade;BA;Lauro de Freitas;169
+2026-10;cidade;RS;Novo Hamburgo;165
+2026-10;cidade;MS;Chapadão do Sul;163
+2026-10;cidade;SP;Santana de Parnaíba;162
+2026-10;cidade;RS;Pelotas;161
+2026-10;cidade;PR;Pinhais;161
+2026-10;cidade;MS;Dourados;159
+2026-10;cidade;MT;Várzea Grande;158
+2026-10;cidade;MA;Imperatriz;157
+2026-10;atividade_sociedades;8211300;Empresas de apoio administrativo;4864
+2026-10;atividade_sociedades;6462000;Holdings;3882
+2026-10;atividade_sociedades;7020400;Consultorias de gestão empresarial;2880
+2026-10;atividade_sociedades;8630503;Clínicas e consultórios médicos;2140
+2026-10;atividade_sociedades;4781400;Lojas de roupas;2109
+2026-10;atividade_sociedades;7319002;Promoção de vendas;1747
+2026-10;atividade_sociedades;7490104;Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários;1729
+2026-10;atividade_sociedades;7112000;Empresas de engenharia;1583
+2026-10;atividade_sociedades;6204000;Consultorias de TI;1574
+2026-10;atividade_sociedades;5611201;Restaurantes;1532
+2026-10;atividade_sociedades;4110700;Incorporação de empreendimentos imobiliários;1504
+2026-10;atividade_sociedades;8650003;Atividades de psicologia e psicanálise;1493
+2026-10;atividade_sociedades;8630504;Consultórios odontológicos;1460
+2026-10;atividade_sociedades;6201501;Empresas de software sob encomenda;1421
+2026-10;atividade_sociedades;5611203;Lanchonetes;1396
+2026-10;atividade_sociedades;4930202;Transportadoras de carga;1349
+2026-10;atividade_sociedades;8599604;Empresas de treinamento;1320
+2026-10;atividade_sociedades;8219999;Preparação de documentos e serviços especializados de apoio administrativo não especificados anteriormente;1277
+2026-10;atividade_sociedades;4712100;Minimercados e mercearias;1083
+2026-10;atividade_sociedades;4120400;Construtoras;1062
+2026-10;atividade_sociedades;6821801;Imobiliárias;1024
+2026-10;atividade_sociedades;8630599;Atividades de atenção ambulatorial não especificadas anteriormente;969
+2026-10;atividade_sociedades;6203100;Desenvolvimento e licenciamento de programas de computador não-customizáveis;932
+2026-10;atividade_sociedades;4729699;Comércio varejista de produtos alimentícios em geral ou especializado em produtos alimentícios não especificados anteriormente;904
+2026-10;atividade_sociedades;8650004;Atividades de fisioterapia;894
