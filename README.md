@@ -8,8 +8,8 @@ Mantido pela [Reveno](https://reveno.com.br) a partir do motor de mudanças do [
 
 | Arquivo | O que tem |
 |---|---|
-| `dados/mudancas-2026-11.csv` | Comparação entre as bases de 10/2026 e 11/2026, por estado e tipo de mudança |
-| `dados/indice-de-aberturas-2026-10.csv` e `.json` | [Índice LeadIA de Aberturas](https://leadia.reveno.com.br/indice-de-aberturas): empresas por mês de abertura (12 meses até 10/2026), por estado, 100 cidades e atividade, sem MEI |
+| `dados/mudancas-AAAA-MM.csv` | Comparação entre a base do mês e a anterior, por estado e tipo de mudança |
+| `dados/indice-de-aberturas-AAAA-MM.csv` e `.json` | [Índice LeadIA de Aberturas](https://leadia.reveno.com.br/indice-de-aberturas): empresas por mês de abertura (12 meses até o mês do arquivo), por estado, 100 cidades e atividade, sem MEI |
 
 Colunas: `referencia` (mês da base), `uf`, `tipo` (`inaptas`, `baixadas`, `saiu-do-simples`, `mudou-de-porte`, `socio-novo`) e `empresas` (contagem).
 

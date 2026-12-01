@@ -1,0 +1,23 @@
+# Uma vez por dia confere se há edição nova dos dados abertos e faz o commit. Sem segredos: usa só o token do próprio repositório.
+name: Atualizar dados
+on:
+  schedule:
+    - cron: "17 13 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: atualizar
+jobs:
+  atualizar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - run: node .github/scripts/atualizar.mjs
+      - name: Commit se mudou
+        run: |
+          set -euo pipefail
+          git add -- dados
+          if git diff --cached --quiet; then echo "nada novo"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Dados abertos: nova edição da Receita Federal"
+          git push
