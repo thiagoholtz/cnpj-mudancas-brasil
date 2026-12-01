@@ -70,8 +70,8 @@ mes;nivel;codigo;nome;aberturas_sem_mei
 2026-10;cidade;SP;Santo André;518
 2026-10;cidade;SP;São José do Rio Preto;464
 2026-10;cidade;ES;Vitória;457
-2026-10;cidade;SP;Osasco;453
 2026-10;cidade;AL;Maceió;453
+2026-10;cidade;SP;Osasco;453
 2026-10;cidade;MA;São Luís;452
 2026-10;cidade;RN;Natal;425
 2026-10;cidade;ES;Vila Velha;387
@@ -98,19 +98,19 @@ mes;nivel;codigo;nome;aberturas_sem_mei
 2026-10;cidade;SP;Bauru;237
 2026-10;cidade;SC;São José;236
 2026-10;cidade;TO;Palmas;235
-2026-10;cidade;PR;Foz do Iguaçu;231
 2026-10;cidade;BA;Feira de Santana;231
+2026-10;cidade;PR;Foz do Iguaçu;231
 2026-10;cidade;RS;Canoas;225
 2026-10;cidade;RJ;Duque de Caxias;224
 2026-10;cidade;SP;Praia Grande;223
 2026-10;cidade;MG;Uberaba;221
-2026-10;cidade;SP;Indaiatuba;221
 2026-10;cidade;RS;Passo Fundo;221
+2026-10;cidade;SP;Indaiatuba;221
 2026-10;cidade;PR;Arapongas;213
 2026-10;cidade;RO;Porto Velho;209
 2026-10;cidade;PR;Fazenda Rio Grande;205
-2026-10;cidade;SP;São Caetano do Sul;201
 2026-10;cidade;SC;Palhoça;201
+2026-10;cidade;SP;São Caetano do Sul;201
 2026-10;cidade;AP;Macapá;200
 2026-10;cidade;CE;Barreira;199
 2026-10;cidade;SP;Cotia;196
@@ -120,11 +120,11 @@ mes;nivel;codigo;nome;aberturas_sem_mei
 2026-10;cidade;PE;Petrolina;189
 2026-10;cidade;PB;Campina Grande;188
 2026-10;cidade;SC;Criciúma;186
-2026-10;cidade;RJ;São Gonçalo;181
 2026-10;cidade;RJ;Nova Iguaçu;181
+2026-10;cidade;RJ;São Gonçalo;181
 2026-10;cidade;SP;Limeira;179
-2026-10;cidade;SP;Presidente Prudente;177
 2026-10;cidade;SP;Americana;177
+2026-10;cidade;SP;Presidente Prudente;177
 2026-10;cidade;MG;Divinópolis;175
 2026-10;cidade;RR;Boa Vista;174
 2026-10;cidade;SP;São Carlos;174
