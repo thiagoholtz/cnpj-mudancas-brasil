@@ -10,6 +10,7 @@ Mantido pela [Reveno](https://reveno.com.br) a partir do motor de mudanças do [
 |---|---|
 | `dados/mudancas-AAAA-MM.csv` | Comparação entre a base do mês e a anterior, por estado e tipo de mudança |
 | `dados/indice-de-aberturas-AAAA-MM.csv` e `.json` | [Índice LeadIA de Aberturas](https://leadia.reveno.com.br/indice-de-aberturas): empresas por mês de abertura (12 meses até o mês do arquivo), por estado, 100 cidades e atividade, sem MEI |
+| `dados/densidade-empresas-AAAA.csv` | [Ranking de cidades](https://leadia.reveno.com.br/ranking-de-cidades): empresas ativas por mil habitantes em todos os municípios, com a população estimada do IBGE do ano. Só naturezas empresariais: sem MEI, produtor rural pessoa física, condomínio, associação ou órgão público |
 
 Colunas: `referencia` (mês da base), `uf`, `tipo` (`inaptas`, `baixadas`, `saiu-do-simples`, `mudou-de-porte`, `socio-novo`) e `empresas` (contagem).
 

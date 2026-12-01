@@ -11,3 +11,7 @@ gravar(`dados/indice-de-aberturas-${d.mes}.json`, js); gravar(`dados/indice-de-a
 
 const r = await fetch(`${O}/research/boletim-receita`, { redirect: 'manual' }); const ref = /boletim-receita-(\d{4}-\d{2})$/.exec(r.headers.get('location') ?? '')?.[1];
 if (ref) { const m = await baixar(`/dados/mudancas-${ref}.csv`); exigir(m.split('\n')[0].replace(/^﻿/, '').split(/[;,]/).map((x) => x.trim()).includes('uf') && m.length < 200_000, 'CSV de mudanças fora do formato'); gravar(`dados/mudancas-${ref}.csv`, m); }
+
+// Densidade por município (Receita × IBGE). O ano vem do cabeçalho do próprio arquivo.
+const dens = await baixar('/dados/densidade-empresas.csv'); const ano = /^\uFEFF?ibge;uf;municipio;populacao_(\d{4});empresas_ativas;abertas_12_meses;empresas_por_mil_habitantes\n/.exec(dens)?.[1]; const nl = dens.trim().split('\n').length;
+exigir(ano && nl > 5_400 && nl < 5_700 && dens.length < 600_000, 'CSV de densidade fora do formato'); gravar(`dados/densidade-empresas-${ano}.csv`, dens);
