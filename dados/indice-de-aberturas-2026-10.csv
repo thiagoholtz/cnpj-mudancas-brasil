@@ -1,4 +1,4 @@
-﻿mes;nivel;codigo;nome;aberturas_sem_mei
+mes;nivel;codigo;nome;aberturas_sem_mei
 2025-11;brasil;BR;Brasil;96278
 2025-12;brasil;BR;Brasil;93369
 2026-01;brasil;BR;Brasil;120791
@@ -56,8 +56,8 @@
 2026-10;cidade;SP;Barueri;688
 2026-10;cidade;PR;Londrina;679
 2026-10;cidade;PB;João Pessoa;664
-2026-10;cidade;SP;Ribeirão Preto;655
 2026-10;cidade;PR;Maringá;655
+2026-10;cidade;SP;Ribeirão Preto;655
 2026-10;cidade;SC;Joinville;621
 2026-10;cidade;MS;Campo Grande;620
 2026-10;cidade;MT;Cuiabá;606
@@ -93,18 +93,18 @@
 2026-10;cidade;SC;Balneário Camboriú;268
 2026-10;cidade;GO;Aparecida de Goiânia;251
 2026-10;cidade;PR;São José dos Pinhais;248
-2026-10;cidade;MG;Montes Claros;240
 2026-10;cidade;GO;Anápolis;240
+2026-10;cidade;MG;Montes Claros;240
 2026-10;cidade;SP;Bauru;237
 2026-10;cidade;SC;São José;236
 2026-10;cidade;TO;Palmas;235
-2026-10;cidade;BA;Feira de Santana;231
 2026-10;cidade;PR;Foz do Iguaçu;231
+2026-10;cidade;BA;Feira de Santana;231
 2026-10;cidade;RS;Canoas;225
 2026-10;cidade;RJ;Duque de Caxias;224
 2026-10;cidade;SP;Praia Grande;223
-2026-10;cidade;SP;Indaiatuba;221
 2026-10;cidade;MG;Uberaba;221
+2026-10;cidade;SP;Indaiatuba;221
 2026-10;cidade;RS;Passo Fundo;221
 2026-10;cidade;PR;Arapongas;213
 2026-10;cidade;RO;Porto Velho;209
@@ -120,11 +120,11 @@
 2026-10;cidade;PE;Petrolina;189
 2026-10;cidade;PB;Campina Grande;188
 2026-10;cidade;SC;Criciúma;186
-2026-10;cidade;RJ;Nova Iguaçu;181
 2026-10;cidade;RJ;São Gonçalo;181
+2026-10;cidade;RJ;Nova Iguaçu;181
 2026-10;cidade;SP;Limeira;179
-2026-10;cidade;SP;Americana;177
 2026-10;cidade;SP;Presidente Prudente;177
+2026-10;cidade;SP;Americana;177
 2026-10;cidade;MG;Divinópolis;175
 2026-10;cidade;RR;Boa Vista;174
 2026-10;cidade;SP;São Carlos;174
@@ -133,8 +133,8 @@
 2026-10;cidade;RS;Novo Hamburgo;165
 2026-10;cidade;MS;Chapadão do Sul;163
 2026-10;cidade;SP;Santana de Parnaíba;162
-2026-10;cidade;RS;Pelotas;161
 2026-10;cidade;PR;Pinhais;161
+2026-10;cidade;RS;Pelotas;161
 2026-10;cidade;MS;Dourados;159
 2026-10;cidade;MT;Várzea Grande;158
 2026-10;cidade;MA;Imperatriz;157
