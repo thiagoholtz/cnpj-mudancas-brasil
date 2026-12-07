@@ -10,6 +10,7 @@ Mantido pela [Reveno](https://reveno.com.br) a partir do motor de mudanças do [
 |---|---|
 | `dados/mudancas-AAAA-MM.csv` | Comparação entre a base do mês e a anterior, por estado e tipo de mudança |
 | `dados/indice-de-aberturas-AAAA-MM.csv` e `.json` | [Índice LeadIA de Aberturas](https://leadia.reveno.com.br/indice-de-aberturas): empresas por mês de abertura (12 meses até o mês do arquivo), por estado, 100 cidades e atividade, sem MEI |
+| `dados/indice-de-aberturas-cidade-atividade-AAAA-MM.csv` | Aberturas do mês por cidade e atividade (CNAE) nas 100 cidades que mais abriram, só cruzamentos com 5 ou mais, sem MEI |
 | `dados/densidade-empresas-AAAA.csv` | [Ranking de cidades](https://leadia.reveno.com.br/ranking-de-cidades): empresas ativas por mil habitantes em todos os municípios, com a população estimada do IBGE do ano. Só naturezas empresariais: sem MEI, produtor rural pessoa física, condomínio, associação ou órgão público |
 
 Colunas: `referencia` (mês da base), `uf`, `tipo` (`inaptas`, `baixadas`, `saiu-do-simples`, `mudou-de-porte`, `socio-novo`) e `empresas` (contagem).
@@ -19,6 +20,12 @@ O boletim de cada mês, com tabelas e método, fica em https://leadia.reveno.com
 O arquivo do índice mais recente fica sempre em https://leadia.reveno.com.br/dados/indice-de-aberturas.csv e `.json`. O mês mais novo pode crescer na edição seguinte, quando a Receita completa os registros, e empresas que abriram e já saíram do cadastro ativo podem não aparecer nos meses antigos: não use para calcular variação de um mês para o outro.
 
 Quantas empresas há por segmento, estado e cidade, com resposta pronta para citar: https://leadia.reveno.com.br/respostas
+
+## Como citar
+
+> LeadIA by Reveno, Índice de Aberturas, edição AAAA-MM, com dados do cadastro público de CNPJ da Receita Federal. https://leadia.reveno.com.br/indice-de-aberturas
+
+O arquivo `CITATION.cff` gera a citação no botão "Cite this repository" do GitHub. Cada mês vira uma release (`vAAAA-MM`) com os arquivos da edição.
 
 ## Usar na sua IA
 

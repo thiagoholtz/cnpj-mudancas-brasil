@@ -15,3 +15,9 @@ if (ref) { const m = await baixar(`/dados/mudancas-${ref}.csv`); exigir(m.split(
 // Densidade por município (Receita × IBGE). O ano vem do cabeçalho do próprio arquivo.
 const dens = await baixar('/dados/densidade-empresas.csv'); const ano = /^\uFEFF?ibge;uf;municipio;populacao_(\d{4});empresas_ativas;abertas_12_meses;empresas_por_mil_habitantes\n/.exec(dens)?.[1]; const nl = dens.trim().split('\n').length;
 exigir(ano && nl > 5_400 && nl < 5_700 && dens.length < 600_000, 'CSV de densidade fora do formato'); gravar(`dados/densidade-empresas-${ano}.csv`, dens);
+
+// Cidade × atividade do Índice (lote SEO 07/12/2026): 100 cidades que mais abriram, cruzamentos com 5 ou mais.
+const ca = await baixar('/dados/indice-de-aberturas-cidade-atividade.csv');
+exigir(/^﻿?mes;uf;cidade;cnae;atividade;aberturas_sem_mei\n/.test(ca) && ca.split('\n')[1]?.startsWith(d.mes) && ca.length < 600_000, 'CSV cidade × atividade fora do formato');
+gravar(`dados/indice-de-aberturas-cidade-atividade-${d.mes}.csv`, ca);
+writeFileSync(process.env.GITHUB_OUTPUT ?? '/dev/null', `mes=${d.mes}\n`, { flag: 'a' });

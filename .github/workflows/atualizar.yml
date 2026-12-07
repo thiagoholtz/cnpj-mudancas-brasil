@@ -13,7 +13,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
-      - run: node .github/scripts/atualizar.mjs
+      - id: dados
+        run: node .github/scripts/atualizar.mjs
       - name: Commit se mudou
         run: |
           set -euo pipefail
@@ -21,3 +22,12 @@ jobs:
           if git diff --cached --quiet; then echo "nada novo"; exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Dados abertos: nova edição da Receita Federal"
           git push
+      - name: Release do mês
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MES: ${{ steps.dados.outputs.mes }}
+        run: |
+          set -euo pipefail
+          [[ "$MES" =~ ^[0-9]{4}-[0-9]{2}$ ]] || exit 0
+          gh release view "v$MES" >/dev/null 2>&1 && exit 0
+          gh release create "v$MES" dados/*-"$MES".* --title "Edição $MES" --notes "Índice LeadIA de Aberturas de $MES: série de 12 meses, estados, 100 cidades, atividades e o cruzamento cidade × atividade. Fonte: cadastro público de CNPJ da Receita Federal, sem MEI. Licença CC BY 4.0. Página: https://leadia.reveno.com.br/indice-de-aberturas"

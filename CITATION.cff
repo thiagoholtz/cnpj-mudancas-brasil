@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Se usar estes dados, cite assim. Licença CC BY 4.0."
+title: "Mudanças e aberturas no cadastro de CNPJ do Brasil"
+abstract: "Dados abertos mensais do LeadIA by Reveno a partir do cadastro público de CNPJ da Receita Federal: Índice de Aberturas (Brasil, estados, cidades, atividades e cidade × atividade, sem MEI), mudanças cadastrais por estado e densidade de empresas por município."
+type: dataset
+authors:
+  - name: "LeadIA by Reveno"
+    website: "https://leadia.reveno.com.br"
+repository-code: "https://github.com/thiagoholtz/cnpj-mudancas-brasil"
+url: "https://leadia.reveno.com.br/indice-de-aberturas"
+license: CC-BY-4.0
+keywords:
+  - CNPJ
+  - Receita Federal
+  - abertura de empresas
+  - dados abertos
+  - Brasil
