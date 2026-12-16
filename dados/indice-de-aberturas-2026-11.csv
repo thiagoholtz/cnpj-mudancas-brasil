@@ -1,0 +1,165 @@
+mes;nivel;codigo;nome;aberturas_sem_mei
+2025-12;brasil;BR;Brasil;93211
+2026-01;brasil;BR;Brasil;120855
+2026-02;brasil;BR;Brasil;125311
+2026-03;brasil;BR;Brasil;148041
+2026-04;brasil;BR;Brasil;123847
+2026-05;brasil;BR;Brasil;116211
+2026-06;brasil;BR;Brasil;119556
+2026-07;brasil;BR;Brasil;131124
+2026-08;brasil;BR;Brasil;144090
+2026-09;brasil;BR;Brasil;123011
+2026-10;brasil;BR;Brasil;114879
+2026-11;brasil;BR;Brasil;107365
+2026-11;estado;SP;São Paulo;36560
+2026-11;estado;MG;Minas Gerais;10017
+2026-11;estado;PR;Paraná;8907
+2026-11;estado;RJ;Rio de Janeiro;6252
+2026-11;estado;SC;Santa Catarina;6165
+2026-11;estado;RS;Rio Grande do Sul;6083
+2026-11;estado;BA;Bahia;4487
+2026-11;estado;GO;Goiás;3979
+2026-11;estado;CE;Ceará;3186
+2026-11;estado;DF;Distrito Federal;3118
+2026-11;estado;PE;Pernambuco;2528
+2026-11;estado;MT;Mato Grosso;2265
+2026-11;estado;ES;Espírito Santo;2104
+2026-11;estado;PA;Pará;1704
+2026-11;estado;MA;Maranhão;1552
+2026-11;estado;MS;Mato Grosso do Sul;1413
+2026-11;estado;PB;Paraíba;1163
+2026-11;estado;AM;Amazonas;979
+2026-11;estado;RN;Rio Grande do Norte;923
+2026-11;estado;AL;Alagoas;788
+2026-11;estado;PI;Piauí;760
+2026-11;estado;TO;Tocantins;680
+2026-11;estado;RO;Rondônia;620
+2026-11;estado;SE;Sergipe;534
+2026-11;estado;AP;Amapá;213
+2026-11;estado;AC;Acre;208
+2026-11;estado;RR;Roraima;177
+2026-11;cidade;SP;São Paulo;16400
+2026-11;cidade;RJ;Rio de Janeiro;3242
+2026-11;cidade;DF;Brasília;3118
+2026-11;cidade;PR;Curitiba;2918
+2026-11;cidade;MG;Belo Horizonte;2628
+2026-11;cidade;RS;Porto Alegre;1634
+2026-11;cidade;CE;Fortaleza;1463
+2026-11;cidade;GO;Goiânia;1383
+2026-11;cidade;BA;Salvador;1287
+2026-11;cidade;SC;Florianópolis;924
+2026-11;cidade;SP;Campinas;862
+2026-11;cidade;PE;Recife;848
+2026-11;cidade;SP;Guarulhos;751
+2026-11;cidade;AM;Manaus;726
+2026-11;cidade;SP;Ribeirão Preto;666
+2026-11;cidade;MT;Cuiabá;626
+2026-11;cidade;MG;Uberlândia;616
+2026-11;cidade;SP;Barueri;607
+2026-11;cidade;MS;Campo Grande;590
+2026-11;cidade;PR;Londrina;588
+2026-11;cidade;PB;João Pessoa;570
+2026-11;cidade;RJ;Niterói;561
+2026-11;cidade;SP;Santo André;551
+2026-11;cidade;SP;São Bernardo do Campo;544
+2026-11;cidade;SC;Joinville;541
+2026-11;cidade;SP;Sorocaba;537
+2026-11;cidade;SP;São José dos Campos;531
+2026-11;cidade;PR;Maringá;523
+2026-11;cidade;SP;Jundiaí;497
+2026-11;cidade;MA;São Luís;449
+2026-11;cidade;SC;Itajaí;442
+2026-11;cidade;PR;Cascavel;438
+2026-11;cidade;ES;Vitória;430
+2026-11;cidade;RN;Natal;425
+2026-11;cidade;SP;São José do Rio Preto;423
+2026-11;cidade;AL;Maceió;408
+2026-11;cidade;SP;Osasco;397
+2026-11;cidade;PA;Belém;359
+2026-11;cidade;SP;Santos;355
+2026-11;cidade;SC;Blumenau;354
+2026-11;cidade;ES;Vila Velha;341
+2026-11;cidade;PI;Teresina;317
+2026-11;cidade;SE;Aracaju;309
+2026-11;cidade;MG;Contagem;306
+2026-11;cidade;RS;Caxias do Sul;298
+2026-11;cidade;SP;Piracicaba;294
+2026-11;cidade;SC;Balneário Camboriú;280
+2026-11;cidade;ES;Serra;279
+2026-11;cidade;SP;Franca;279
+2026-11;cidade;BA;Feira de Santana;277
+2026-11;cidade;SP;Mogi das Cruzes;271
+2026-11;cidade;MG;Juiz de Fora;268
+2026-11;cidade;GO;Aparecida de Goiânia;259
+2026-11;cidade;TO;Palmas;254
+2026-11;cidade;PR;Ponta Grossa;250
+2026-11;cidade;SC;Chapecó;250
+2026-11;cidade;SP;Indaiatuba;244
+2026-11;cidade;PR;Arapongas;238
+2026-11;cidade;GO;Anápolis;234
+2026-11;cidade;MG;Betim;226
+2026-11;cidade;RS;Canoas;224
+2026-11;cidade;PE;Petrolina;219
+2026-11;cidade;SC;São José;219
+2026-11;cidade;PR;Foz do Iguaçu;215
+2026-11;cidade;PR;São José dos Pinhais;215
+2026-11;cidade;RO;Porto Velho;215
+2026-11;cidade;BA;Lauro de Freitas;211
+2026-11;cidade;RJ;Duque de Caxias;207
+2026-11;cidade;SP;Bauru;204
+2026-11;cidade;RS;Passo Fundo;201
+2026-11;cidade;SP;Praia Grande;198
+2026-11;cidade;SP;São Caetano do Sul;195
+2026-11;cidade;SP;Americana;192
+2026-11;cidade;PR;Fazenda Rio Grande;190
+2026-11;cidade;PE;Caruaru;188
+2026-11;cidade;MT;Rondonópolis;186
+2026-11;cidade;SC;Criciúma;183
+2026-11;cidade;SP;Cotia;183
+2026-11;cidade;SC;Palhoça;181
+2026-11;cidade;MG;Uberaba;180
+2026-11;cidade;RJ;Nova Iguaçu;177
+2026-11;cidade;RS;Novo Hamburgo;175
+2026-11;cidade;RJ;São Gonçalo;169
+2026-11;cidade;BA;Vitória da Conquista;164
+2026-11;cidade;MG;Montes Claros;164
+2026-11;cidade;SP;Santana de Parnaíba;163
+2026-11;cidade;MS;Dourados;162
+2026-11;cidade;SP;Limeira;160
+2026-11;cidade;SP;Suzano;159
+2026-11;cidade;PB;Campina Grande;158
+2026-11;cidade;CE;Caucaia;157
+2026-11;cidade;SC;Jaraguá do Sul;157
+2026-11;cidade;AP;Macapá;156
+2026-11;cidade;PR;Guarapuava;156
+2026-11;cidade;MT;Sinop;155
+2026-11;cidade;GO;Rio Verde;154
+2026-11;cidade;SP;São Carlos;151
+2026-11;cidade;MG;Divinópolis;150
+2026-11;cidade;SP;Presidente Prudente;148
+2026-11;cidade;SP;Birigui;147
+2026-11;atividade_sociedades;6911701;Escritórios de advocacia;277
+2026-11;atividade_sociedades;8630503;Clínicas e consultórios médicos;47
+2026-11;atividade_sociedades;6424703;Cooperativas de crédito mútuo;30
+2026-11;atividade_sociedades;5239701;Serviços de praticagem;25
+2026-11;atividade_sociedades;8640202;Laboratórios clínicos;17
+2026-11;atividade_sociedades;6920601;Escritórios de contabilidade;14
+2026-11;atividade_sociedades;8630502;Atividade médica ambulatorial com recursos para realização de exames complementares;11
+2026-11;atividade_sociedades;3811400;Coleta de resíduos não-perigosos;10
+2026-11;atividade_sociedades;6462000;Holdings;9
+2026-11;atividade_sociedades;8630504;Consultórios odontológicos;8
+2026-11;atividade_sociedades;4930202;Transportadoras de carga;7
+2026-11;atividade_sociedades;8630501;Atividade médica ambulatorial com recursos para realização de procedimentos cirúrgicos;7
+2026-11;atividade_sociedades;7020400;Consultorias de gestão empresarial;5
+2026-11;atividade_sociedades;8599604;Empresas de treinamento;5
+2026-11;atividade_sociedades;8630599;Atividades de atenção ambulatorial não especificadas anteriormente;5
+2026-11;atividade_sociedades;0210101;Cultivo de eucalipto;4
+2026-11;atividade_sociedades;4633801;Comércio atacadista de frutas, verduras, raízes, tubérculos, hortaliças e legumes frescos;4
+2026-11;atividade_sociedades;6612605;Agentes de investimentos em aplicações financeiras;4
+2026-11;atividade_sociedades;8211300;Empresas de apoio administrativo;4
+2026-11;atividade_sociedades;8650003;Atividades de psicologia e psicanálise;4
+2026-11;atividade_sociedades;0322101;Criação de peixes em água doce;3
+2026-11;atividade_sociedades;0724301;Extração de minério de metais preciosos;3
+2026-11;atividade_sociedades;4623199;Comércio atacadista de matérias-primas agrícolas não especificadas anteriormente;3
+2026-11;atividade_sociedades;4683400;Comércio atacadista de defensivos agrícolas, adubos, fertilizantes e corretivos do solo;3
+2026-11;atividade_sociedades;6424704;Cooperativas de crédito rural;3
