@@ -138,28 +138,28 @@ mes;nivel;codigo;nome;aberturas_sem_mei
 2026-11;cidade;MG;Divinópolis;150
 2026-11;cidade;SP;Presidente Prudente;148
 2026-11;cidade;SP;Birigui;147
-2026-11;atividade_sociedades;6911701;Escritórios de advocacia;277
-2026-11;atividade_sociedades;8630503;Clínicas e consultórios médicos;47
-2026-11;atividade_sociedades;6424703;Cooperativas de crédito mútuo;30
-2026-11;atividade_sociedades;5239701;Serviços de praticagem;25
-2026-11;atividade_sociedades;8640202;Laboratórios clínicos;17
-2026-11;atividade_sociedades;6920601;Escritórios de contabilidade;14
-2026-11;atividade_sociedades;8630502;Atividade médica ambulatorial com recursos para realização de exames complementares;11
-2026-11;atividade_sociedades;3811400;Coleta de resíduos não-perigosos;10
-2026-11;atividade_sociedades;6462000;Holdings;9
-2026-11;atividade_sociedades;8630504;Consultórios odontológicos;8
-2026-11;atividade_sociedades;4930202;Transportadoras de carga;7
-2026-11;atividade_sociedades;8630501;Atividade médica ambulatorial com recursos para realização de procedimentos cirúrgicos;7
-2026-11;atividade_sociedades;7020400;Consultorias de gestão empresarial;5
-2026-11;atividade_sociedades;8599604;Empresas de treinamento;5
-2026-11;atividade_sociedades;8630599;Atividades de atenção ambulatorial não especificadas anteriormente;5
-2026-11;atividade_sociedades;0210101;Cultivo de eucalipto;4
-2026-11;atividade_sociedades;4633801;Comércio atacadista de frutas, verduras, raízes, tubérculos, hortaliças e legumes frescos;4
-2026-11;atividade_sociedades;6612605;Agentes de investimentos em aplicações financeiras;4
-2026-11;atividade_sociedades;8211300;Empresas de apoio administrativo;4
-2026-11;atividade_sociedades;8650003;Atividades de psicologia e psicanálise;4
-2026-11;atividade_sociedades;0322101;Criação de peixes em água doce;3
-2026-11;atividade_sociedades;0724301;Extração de minério de metais preciosos;3
-2026-11;atividade_sociedades;4623199;Comércio atacadista de matérias-primas agrícolas não especificadas anteriormente;3
-2026-11;atividade_sociedades;4683400;Comércio atacadista de defensivos agrícolas, adubos, fertilizantes e corretivos do solo;3
-2026-11;atividade_sociedades;6424704;Cooperativas de crédito rural;3
+2026-11;atividade_sociedades;6462000;Holdings;4516
+2026-11;atividade_sociedades;8211300;Empresas de apoio administrativo;4418
+2026-11;atividade_sociedades;8630503;Clínicas e consultórios médicos;2952
+2026-11;atividade_sociedades;7020400;Consultorias de gestão empresarial;2638
+2026-11;atividade_sociedades;4781400;Lojas de roupas;1808
+2026-11;atividade_sociedades;4110700;Incorporação de empreendimentos imobiliários;1742
+2026-11;atividade_sociedades;7490104;Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários;1593
+2026-11;atividade_sociedades;7319002;Promoção de vendas;1586
+2026-11;atividade_sociedades;5611201;Restaurantes;1501
+2026-11;atividade_sociedades;8630504;Consultórios odontológicos;1487
+2026-11;atividade_sociedades;6204000;Consultorias de TI;1475
+2026-11;atividade_sociedades;7112000;Empresas de engenharia;1413
+2026-11;atividade_sociedades;8650003;Atividades de psicologia e psicanálise;1392
+2026-11;atividade_sociedades;5611203;Lanchonetes;1232
+2026-11;atividade_sociedades;6201501;Empresas de software sob encomenda;1225
+2026-11;atividade_sociedades;4930202;Transportadoras de carga;1197
+2026-11;atividade_sociedades;8630599;Atividades de atenção ambulatorial não especificadas anteriormente;1176
+2026-11;atividade_sociedades;8599604;Empresas de treinamento;1165
+2026-11;atividade_sociedades;8219999;Preparação de documentos e serviços especializados de apoio administrativo não especificados anteriormente;1135
+2026-11;atividade_sociedades;6810202;Aluguel de imóveis próprios;1121
+2026-11;atividade_sociedades;4712100;Minimercados e mercearias;1102
+2026-11;atividade_sociedades;6203100;Desenvolvimento e licenciamento de programas de computador não-customizáveis;1066
+2026-11;atividade_sociedades;6821801;Imobiliárias;1002
+2026-11;atividade_sociedades;4120400;Construtoras;966
+2026-11;atividade_sociedades;6810201;Compra e venda de imóveis próprios;906
